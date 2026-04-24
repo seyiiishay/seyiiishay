@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Oluwaseyi
-- 👀 I’m a Computer Science Student
+- 👀 I’m a Software Developer
 - 🌱 I’m currently learning Web development (Frontend & Backend), UI UX Designs
 - 💞️ I’m looking to collaborate on projects. I am currently developing projects.
 - 📫 How to reach me pfowokan2000@gmail.com
